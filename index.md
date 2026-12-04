@@ -1,6 +1,6 @@
-# Privacy Policy for Niwa (iOS)
+# Privacy Policy for Niwa
 
-**Last updated:** October 2026
+**Last updated:** December 2026
 
 Niwa ("we", "our", or "the App") is an autonomous, offline plant care companion designed with a privacy-first approach. We believe your plant care routines and personal data belong entirely to you.
 
@@ -12,16 +12,16 @@ Niwa ("we", "our", or "the App") is an autonomous, offline plant care companion 
 * **No User Accounts:** You do not need to register, log in, or provide an email address to use the App.
 
 ### 2. On-Device Local Storage
-* All information you create in the App — including your plants, watering schedules, care logs, photos, and notes — is stored exclusively on your device using Apple's native **SwiftData** framework.
-* If you create a backup, the JSON file is generated locally and is only transferred if you explicitly share it via AirDrop, iCloud Drive, or the iOS Files app.
+* All information you create in the App — including your plants, watering schedules, care logs, photos, and notes — is stored exclusively on your device using local on-device storage **(Apple SwiftData on iOS / Room SQLite on Android)** framework.
+* If you create a backup, the JSON file is generated locally and is only transferred if you explicitly share it via standard system sharing / file manager, or the iOS / Android Files app.
 
 ### 3. Device Permissions
 Niwa requests access only to features strictly necessary for its functionality:
-* **Notifications (`UNUserNotificationCenter`):** Used solely to schedule local, predictive on-device reminders when a plant needs watering. No notification payload is ever sent over the internet.
-* **Photo Library (`PhotosUI`):** Used only when you choose to attach photos of your plants to their growth timeline. Photos remain stored securely on your device.
+* **Notifications (`UNUserNotificationCenter` / `local notifications`):** Used solely to schedule local, predictive on-device reminders when a plant needs watering. No notification payload is ever sent over the internet.
+* **Photo Library (`PhotosUI` / `system Photo Picker`):** Used only when you choose to attach photos of your plants to their growth timeline. Photos remain stored securely on your device.
 
 ### 4. Data Retention and Deletion
-Since all data resides on your physical iPhone:
+Since all data resides on your physical your device:
 * You can delete individual plants, photos, or logs at any time directly in the App.
 * Deleting the App from your device permanently removes all stored data.
 
